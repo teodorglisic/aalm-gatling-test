@@ -1,18 +1,22 @@
-Gatling plugin for Maven - Java demo project
-============================================
+# AALM Gatling Performance Tests
 
-A simple showcase of a Maven project using the Gatling plugin for Maven. Refer to the plugin documentation
-[on the Gatling website](https://docs.gatling.io/reference/integrations/build-tools/maven-plugin/) for usage.
+![Language Badge](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-This project is written in Java, others are available for [Kotlin](https://github.com/gatling/gatling-maven-plugin-demo-kotlin)
-and [Scala](https://github.com/gatling/gatling-maven-plugin-demo-scala).
+## 📝 Description
+Performance and load testing suite for the AALM microservice ecosystem using the Gatling framework.
+This project was built as part of my studies (Wirtschaftsinformatik @ FHNW) or as a personal learning project.
 
-It includes:
+## 🛠️ Tech Stack
+- **Language:** Java
+- **Frameworks & Tools:** Java, Gatling, Maven, Scala/Java DSL.
 
-* [Maven Wrapper](https://maven.apache.org/wrapper/), so that you can immediately run Maven with `./mvnw` without having
-  to install it on your computer
-* minimal `pom.xml`
-* latest version of `io.gatling:gatling-maven-plugin` applied
-* sample [Simulation](https://docs.gatling.io/reference/glossary/#simulation) class,
-  demonstrating sufficient Gatling functionality
-* proper source file layout
+## 🚀 Key Features
+- High-concurrency load simulations
+- Stress testing REST API endpoints
+- Comprehensive performance report generation
+
+## 💻 How to Run / Build
+To get started with this repository locally:
+```bash
+mvn gatling:test
+```
